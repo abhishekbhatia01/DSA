@@ -208,6 +208,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhishekbhatia01/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/abhishekbhatia01/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0374-guess-number-higher-or-lower](https://github.com/abhishekbhatia01/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [1004-max-consecutive-ones-iii](https://github.com/abhishekbhatia01/DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
@@ -296,4 +297,8 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/abhishekbhatia01/DSA/tree/master/0743-network-delay-time) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/abhishekbhatia01/DSA/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
