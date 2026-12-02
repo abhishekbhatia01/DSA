@@ -17,6 +17,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/abhishekbhatia01/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0435-non-overlapping-intervals](https://github.com/abhishekbhatia01/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abhishekbhatia01/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0542-01-matrix](https://github.com/abhishekbhatia01/DSA/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/abhishekbhatia01/DSA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/abhishekbhatia01/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/abhishekbhatia01/DSA/tree/master/1046-last-stone-weight) |
@@ -35,6 +36,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhishekbhatia01/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0435-non-overlapping-intervals](https://github.com/abhishekbhatia01/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0516-longest-palindromic-subsequence](https://github.com/abhishekbhatia01/DSA/tree/master/0516-longest-palindromic-subsequence) |
+| [0542-01-matrix](https://github.com/abhishekbhatia01/DSA/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/abhishekbhatia01/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/abhishekbhatia01/DSA/tree/master/1143-longest-common-subsequence) |
 ## Greedy
@@ -143,6 +145,7 @@
 | [0210-course-schedule-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0210-course-schedule-ii) |
 | [0404-sum-of-left-leaves](https://github.com/abhishekbhatia01/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/abhishekbhatia01/DSA/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/abhishekbhatia01/DSA/tree/master/0542-01-matrix) |
 | [0684-redundant-connection](https://github.com/abhishekbhatia01/DSA/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/abhishekbhatia01/DSA/tree/master/0743-network-delay-time) |
@@ -154,6 +157,7 @@
 | [0037-sudoku-solver](https://github.com/abhishekbhatia01/DSA/tree/master/0037-sudoku-solver) |
 | [0200-number-of-islands](https://github.com/abhishekbhatia01/DSA/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/abhishekbhatia01/DSA/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/abhishekbhatia01/DSA/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/abhishekbhatia01/DSA/tree/master/0994-rotting-oranges) |
 ## Bidirectional Search
 |  |
