@@ -51,6 +51,7 @@
 | [0015-3sum](https://github.com/abhishekbhatia01/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0047-permutations-ii) |
 | [0148-sort-list](https://github.com/abhishekbhatia01/DSA/tree/master/0148-sort-list) |
+| [0242-valid-anagram](https://github.com/abhishekbhatia01/DSA/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/abhishekbhatia01/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abhishekbhatia01/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 ## Linked List
@@ -91,6 +92,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/abhishekbhatia01/DSA/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/abhishekbhatia01/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0242-valid-anagram](https://github.com/abhishekbhatia01/DSA/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/abhishekbhatia01/DSA/tree/master/0567-permutation-in-string) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/abhishekbhatia01/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Design
@@ -107,6 +109,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/abhishekbhatia01/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0072-edit-distance](https://github.com/abhishekbhatia01/DSA/tree/master/0072-edit-distance) |
 | [0127-word-ladder](https://github.com/abhishekbhatia01/DSA/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/abhishekbhatia01/DSA/tree/master/0242-valid-anagram) |
 | [0516-longest-palindromic-subsequence](https://github.com/abhishekbhatia01/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/abhishekbhatia01/DSA/tree/master/0567-permutation-in-string) |
 | [1143-longest-common-subsequence](https://github.com/abhishekbhatia01/DSA/tree/master/1143-longest-common-subsequence) |
