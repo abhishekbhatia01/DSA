@@ -20,6 +20,7 @@
 | [0435-non-overlapping-intervals](https://github.com/abhishekbhatia01/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/abhishekbhatia01/DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0542-01-matrix](https://github.com/abhishekbhatia01/DSA/tree/master/0542-01-matrix) |
+| [0739-daily-temperatures](https://github.com/abhishekbhatia01/DSA/tree/master/0739-daily-temperatures) |
 | [0994-rotting-oranges](https://github.com/abhishekbhatia01/DSA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/abhishekbhatia01/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/abhishekbhatia01/DSA/tree/master/1046-last-stone-weight) |
@@ -205,6 +206,7 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/abhishekbhatia01/DSA/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/abhishekbhatia01/DSA/tree/master/0739-daily-temperatures) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -320,4 +322,8 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/abhishekbhatia01/DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/abhishekbhatia01/DSA/tree/master/0374-guess-number-higher-or-lower) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/abhishekbhatia01/DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
