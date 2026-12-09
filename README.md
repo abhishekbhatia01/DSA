@@ -135,6 +135,7 @@
 | [0200-number-of-islands](https://github.com/abhishekbhatia01/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/abhishekbhatia01/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/abhishekbhatia01/DSA/tree/master/0404-sum-of-left-leaves) |
@@ -155,6 +156,7 @@
 | [0200-number-of-islands](https://github.com/abhishekbhatia01/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/abhishekbhatia01/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/abhishekbhatia01/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/abhishekbhatia01/DSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/abhishekbhatia01/DSA/tree/master/0542-01-matrix) |
@@ -255,6 +257,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/abhishekbhatia01/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/abhishekbhatia01/DSA/tree/master/0404-sum-of-left-leaves) |
@@ -267,6 +270,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/abhishekbhatia01/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/abhishekbhatia01/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/abhishekbhatia01/DSA/tree/master/0404-sum-of-left-leaves) |
