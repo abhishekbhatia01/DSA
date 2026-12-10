@@ -147,6 +147,7 @@
 | [0684-redundant-connection](https://github.com/abhishekbhatia01/DSA/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/abhishekbhatia01/DSA/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/abhishekbhatia01/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Breadth-First Search
 |  |
@@ -167,6 +168,7 @@
 | [0684-redundant-connection](https://github.com/abhishekbhatia01/DSA/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/abhishekbhatia01/DSA/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/abhishekbhatia01/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/abhishekbhatia01/DSA/tree/master/0994-rotting-oranges) |
 ## Matrix
@@ -304,6 +306,7 @@
 | [0684-redundant-connection](https://github.com/abhishekbhatia01/DSA/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/abhishekbhatia01/DSA/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/abhishekbhatia01/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Union-Find
 |  |
@@ -311,6 +314,7 @@
 | [0200-number-of-islands](https://github.com/abhishekbhatia01/DSA/tree/master/0200-number-of-islands) |
 | [0684-redundant-connection](https://github.com/abhishekbhatia01/DSA/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0685-redundant-connection-ii) |
+| [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
 ## Topological Sort
 |  |
 | ------- |
@@ -354,4 +358,12 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/abhishekbhatia01/DSA/tree/master/0347-top-k-frequent-elements) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
