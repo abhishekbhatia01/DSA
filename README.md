@@ -39,6 +39,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/abhishekbhatia01/DSA/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/abhishekbhatia01/DSA/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abhishekbhatia01/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0213-house-robber-ii](https://github.com/abhishekbhatia01/DSA/tree/master/0213-house-robber-ii) |
@@ -350,6 +351,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/abhishekbhatia01/DSA/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/abhishekbhatia01/DSA/tree/master/0062-unique-paths) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -370,4 +372,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/abhishekbhatia01/DSA/tree/master/0785-is-graph-bipartite) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/abhishekbhatia01/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
